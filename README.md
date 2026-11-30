@@ -25,7 +25,7 @@
 <div id="quote" align="center">
   <summary>Quote of the Day</summary>
   <p>
-    “Put a grain of boldness into everything you do.”  –  Baltasar Gracian
+    “You have to think big to be big.”  –  Claude M. Bristol
   </p>
 </div>
 

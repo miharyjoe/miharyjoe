@@ -25,7 +25,7 @@
 <div id="quote" align="center">
   <summary>Quote of the Day</summary>
   <p>
-    “There are no secrets to success. It is the result of preparation, hard work, and learning from failure.”  –  Colin Powell
+    “Chance favors those in motion.”  –  James H. Austin
   </p>
 </div>
 

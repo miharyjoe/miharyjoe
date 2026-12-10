@@ -25,7 +25,7 @@
 <div id="quote" align="center">
   <summary>Quote of the Day</summary>
   <p>
-    “Chance favors those in motion.”  –  James H. Austin
+    “The people who achieve success are the ones with grit, determination, and guts.” – Russell Brunson
   </p>
 </div>
 

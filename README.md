@@ -25,7 +25,7 @@
 <div id="quote" align="center">
   <summary>Quote of the Day</summary>
   <p>
-    “The people who achieve success are the ones with grit, determination, and guts.” – Russell Brunson
+    “As long as there’s breath in You–Persist!  –  Bernard Kelvin Clive
   </p>
 </div>
 

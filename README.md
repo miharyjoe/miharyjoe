@@ -25,7 +25,7 @@
 <div id="quote" align="center">
   <summary>Quote of the Day</summary>
   <p>
-    “As long as there’s breath in You–Persist!  –  Bernard Kelvin Clive
+    “All our dreams can come true, if we have the courage to pursue them.”  –  Walt Disney
   </p>
 </div>
 

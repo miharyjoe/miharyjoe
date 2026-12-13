@@ -25,7 +25,7 @@
 <div id="quote" align="center">
   <summary>Quote of the Day</summary>
   <p>
-    “All our dreams can come true, if we have the courage to pursue them.”  –  Walt Disney
+    “Your true success in life begins only when you make the commitment to become excellent at what you do.”  –  Brian Tracy
   </p>
 </div>
 

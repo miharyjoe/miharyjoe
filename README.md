@@ -25,7 +25,7 @@
 <div id="quote" align="center">
   <summary>Quote of the Day</summary>
   <p>
-    “Your true success in life begins only when you make the commitment to become excellent at what you do.”  –  Brian Tracy
+    “Don’t wait.  The time will never be just right.”  –  Napoleon Hill
   </p>
 </div>
 

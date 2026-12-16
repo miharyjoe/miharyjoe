@@ -25,7 +25,7 @@
 <div id="quote" align="center">
   <summary>Quote of the Day</summary>
   <p>
-    “Don’t wait.  The time will never be just right.”  –  Napoleon Hill
+    “If you don’t give up, you still have a chance. Giving up is the greatest failure.”  –  Jack Ma
   </p>
 </div>
 

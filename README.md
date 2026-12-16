@@ -25,7 +25,7 @@
 <div id="quote" align="center">
   <summary>Quote of the Day</summary>
   <p>
-    “If you don’t give up, you still have a chance. Giving up is the greatest failure.”  –  Jack Ma
+    “Dreams don’t work unless you do.”  –  John C. Maxwell
   </p>
 </div>
 

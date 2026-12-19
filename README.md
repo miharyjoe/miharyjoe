@@ -25,7 +25,7 @@
 <div id="quote" align="center">
   <summary>Quote of the Day</summary>
   <p>
-    “The people who stick with things for years and never stop almost always win the race.”  –  James Clear
+    “Be Fearless in the pursuit of what sets your soul on fire.”  –  Anonymous
   </p>
 </div>
 

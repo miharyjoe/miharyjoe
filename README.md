@@ -25,7 +25,7 @@
 <div id="quote" align="center">
   <summary>Quote of the Day</summary>
   <p>
-    “Be Fearless in the pursuit of what sets your soul on fire.”  –  Anonymous
+    “A goal is a dream with a finish line.”  –  Duke Ellington
   </p>
 </div>
 

@@ -25,7 +25,7 @@
 <div id="quote" align="center">
   <summary>Quote of the Day</summary>
   <p>
-    “A goal is a dream with a finish line.”  –  Duke Ellington
+    “Listen, every overnight success has taken 15 years, and that’s just the way it goes.” – Daymond John
   </p>
 </div>
 

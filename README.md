@@ -25,7 +25,7 @@
 <div id="quote" align="center">
   <summary>Quote of the Day</summary>
   <p>
-    “Listen, every overnight success has taken 15 years, and that’s just the way it goes.” – Daymond John
+    “It’s not about money or connections.  It’s the willingness to outwork and outlearn everyone when it comes to your business.”  –  Mark Cuban
   </p>
 </div>
 

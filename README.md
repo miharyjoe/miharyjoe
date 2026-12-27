@@ -25,7 +25,7 @@
 <div id="quote" align="center">
   <summary>Quote of the Day</summary>
   <p>
-    “One step at a time.  One punch at a time.  One round at a time.”  –  Rocky Balboa
+    “Only put off until tomorrow what you are willing to die having left undone.”  –  Pablo Picasso
   </p>
 </div>
 

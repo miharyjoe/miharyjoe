@@ -25,7 +25,7 @@
 <div id="quote" align="center">
   <summary>Quote of the Day</summary>
   <p>
-    “Only put off until tomorrow what you are willing to die having left undone.”  –  Pablo Picasso
+    “Dreams don’t work unless you do.”  –  John C. Maxwell
   </p>
 </div>
 

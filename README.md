@@ -25,7 +25,7 @@
 <div id="quote" align="center">
   <summary>Quote of the Day</summary>
   <p>
-    “Dreams don’t work unless you do.”  –  John C. Maxwell
+    “Focus on making yourself better, not on thinking that you are better.”  –  Bodhi Sanders
   </p>
 </div>
 

@@ -25,7 +25,7 @@
 <div id="quote" align="center">
   <summary>Quote of the Day</summary>
   <p>
-    “You can’t use up creativity. The more you use, the more you have.”  –  Maya Angelou
+    “To be a champ you have to believe in yourself when no one else will.” –  Sugar Ray Robinson
   </p>
 </div>
 

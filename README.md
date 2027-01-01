@@ -25,7 +25,7 @@
 <div id="quote" align="center">
   <summary>Quote of the Day</summary>
   <p>
-    “To be a champ you have to believe in yourself when no one else will.” –  Sugar Ray Robinson
+    “Things may come to those who wait, but only the things left by those who hustle.”  –  Abraham Lincoln
   </p>
 </div>
 

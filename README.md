@@ -25,7 +25,7 @@
 <div id="quote" align="center">
   <summary>Quote of the Day</summary>
   <p>
-    “Things may come to those who wait, but only the things left by those who hustle.”  –  Abraham Lincoln
+    “Anything’s possible if you’ve got enough grit.”  –  Atlas Rowe
   </p>
 </div>
 
